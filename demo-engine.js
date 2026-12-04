@@ -229,6 +229,10 @@
     return { raw: key, sequences: [[[{ stem: true, forms: keyForms, synonyms }]]], size: 1, crossParts: false, polarity };
   }
 
+  const GENERIC_ASK = 'Посмотри на подсказку и попробуй ещё раз.';
+
+  const OLD_GENERIC_ASK = /^скажи ещ[её] немного своими словами(?:[\s.!?,:;–—-]|$)/iu;
+
   let rules = {};
   let loadProblems = [];
 
@@ -253,7 +257,8 @@
       }
       if (!groups.length) { loadProblems.push(id + ': нет ни одной идеи'); continue; }
       rules[id] = {
-        fingerprint: entry.fp, ask: entry.ask,
+        fingerprint: entry.fp,
+        ask: OLD_GENERIC_ASK.test((entry.ask || '').trim()) ? GENERIC_ASK : entry.ask,
         need: Math.max(1, Math.min(entry.need || 1, groups.length)),
         groups, bad, authored: true, soft: !!entry.soft,
         exact: new Set((entry.exact || []).map(exactKey).filter(Boolean))
@@ -262,8 +267,6 @@
     fallbackCache = {};
     return rules;
   }
-
-  const GENERIC_ASK = 'Посмотри на подсказку и попробуй ещё раз.';
 
   /* ---------------------------------------------------------------- фразы */
 
