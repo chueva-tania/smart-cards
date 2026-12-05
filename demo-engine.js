@@ -229,9 +229,7 @@
     return { raw: key, sequences: [[[{ stem: true, forms: keyForms, synonyms }]]], size: 1, crossParts: false, polarity };
   }
 
-  const GENERIC_ASK = 'Посмотри на подсказку и попробуй ещё раз.';
-
-  const OLD_GENERIC_ASK = /^скажи ещ[её] немного своими словами(?:[\s.!?,:;–—-]|$)/iu;
+  const GENERIC_PROMPT = /^(?:скажи ещ[её] немного своими словами(?:[\s.!?,:;–—-]|$)|посмотри на подсказку и попробуй ещ[её] раз\.?$)/iu;
 
   let rules = {};
   let loadProblems = [];
@@ -258,7 +256,7 @@
       if (!groups.length) { loadProblems.push(id + ': нет ни одной идеи'); continue; }
       rules[id] = {
         fingerprint: entry.fp,
-        ask: OLD_GENERIC_ASK.test((entry.ask || '').trim()) ? GENERIC_ASK : entry.ask,
+        ask: GENERIC_PROMPT.test((entry.ask || '').trim()) ? '' : entry.ask,
         need: Math.max(1, Math.min(entry.need || 1, groups.length)),
         groups, bad, authored: true, soft: !!entry.soft,
         exact: new Set((entry.exact || []).map(exactKey).filter(Boolean))
@@ -608,7 +606,7 @@
       const polarity = states.length && states.every(Boolean) ? 'negated' : 'positive';
       groups.push([keyPattern(key, polarity)]);
     }
-    const rule = { fingerprint: fp, ask: GENERIC_ASK, need: 1, groups, bad: [], authored: false, soft: false, exact: new Set() };
+    const rule = { fingerprint: fp, ask: '', need: 1, groups, bad: [], authored: false, soft: false, exact: new Set() };
     fallbackCache[cacheKey] = rule;
     return rule;
   }

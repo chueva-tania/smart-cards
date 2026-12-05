@@ -25,9 +25,10 @@ function render(){
   misses++;previous=text;if(!verdict.vetoed)basis=basis?basis+' '+text:text;
   if(misses>Math.max(1,c.hints.length)){complete(false,'Пока не удалось понять твою мысль. Сравни свой ответ с объяснением.');return;}
   if(hints<c.hints.length){hints++;showHints();if(hints===c.hints.length)hintButton.textContent='Показать объяснение';}
-  feedback.className='feedback ask';feedback.textContent=(verdict.vetoed?'Подумай ещё раз. ':'')+(misses===1?verdict.question:'Пока не вижу этой мысли. Посмотри на новую подсказку и дополни ответ.');
+  const followUp=misses===1?verdict.question:'Пока не вижу этой мысли. Посмотри на новую подсказку и дополни ответ.';
+  feedback.className='feedback ask';feedback.textContent=(verdict.vetoed?'Подумай ещё раз. ':'')+followUp;
   feedback.append(el('span','Ты уже ответил(а): «'+text+'»','said'));
-  input.value='';input.placeholder='Ответь на уточнение…';input.focus();});
+  input.value='';input.placeholder=followUp?'Ответь на уточнение…':'';input.focus();});
 }
 function renderWord(c){
  const selected=new Set(), row=el('div',null,'slots'),clues=el('div'),keys=el('div',null,'letter-keys'),actions=el('div',null,'actions'),feedback=el('p',null,'feedback');
