@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8e8cb">
+  <meta name="description" content="Вспоминалка — школьный тренажёр для 2–7 классов. Карточки с проверкой ответов, подсказками и прогрессом по темам.">
+  <title>Вспоминалка — школьные карточки для 2–7 классов</title>
+  <link rel="icon" href="/landing/assets/icon.png?v=aa437ec78b" type="image/png" sizes="144x144">
+  <link rel="preload" href="/landing/assets/book.webp" as="image">
+  <link rel="stylesheet" href="/landing/landing.css?v=11">
+  <link rel="stylesheet" href="/landing/phone-demo.css?v=8">
+  <script src="/landing/landing.js?v=16" type="module"></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">К содержанию</a>
+  <div class="reading-progress" aria-hidden="true"></div>
+  <div class="opening">
+    <header class="site-header wrap">
+      <a class="wordmark" href="#top">Вспоминалка</a>
+      <nav aria-label="Разделы страницы">
+        <a href="#screens">Занятия</a>
+        <a href="#inside">Что внутри</a>
+      </nav>
+      <a class="paint-button header-download" href="#download">
+        Скачать <span aria-hidden="true">↓</span>
+      </a>
+    </header>
+
+    <main id="main">
+      <section class="intro wrap" aria-labelledby="intro-title">
+        <div class="intro-heading">
+          <span class="eyebrow">Школьный тренажёр</span>
+          <h1 id="intro-title" class="paint-title">Карточки для 2–7 классов</h1>
+        </div>
+
+        <div class="book">
+          <figure class="book-page book-art">
+            <a class="pinned-picture image-link" href="/landing/assets/first-ten.jpg" aria-label="Увеличить обложку темы «Первый десяток»">
+              <img src="/landing/assets/first-ten.jpg" alt="Белка раскладывает яблоки по ячейкам деревянного лотка" width="1160" height="773" fetchpriority="high">
+            </a>
+            <figcaption>
+              <span class="eyebrow">Математика · 2 класс</span>
+              <strong>Первый десяток</strong>
+            </figcaption>
+            <span class="folio" aria-hidden="true">01</span>
+          </figure>
+          <div class="book-page book-copy">
+            <span class="eyebrow">О приложении</span>
+            <h2>Повторение<br class="desktop-break"> школьных тем</h2>
+            <p>«Вспоминалка» помогает вспомнить правила, слова и сюжеты произведений. Подходит, чтобы закрепить тему после урока, подготовиться к контрольной или вернуться к тому, что успело забыться.</p>
+            <a class="paint-button" href="#screens">Посмотреть занятия <span aria-hidden="true">↓</span></a>
+            <span class="folio" aria-hidden="true">02</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="learning wrap" aria-labelledby="learning-title">
+        <div class="section-heading" data-reveal>
+          <h2 id="learning-title" class="paint-title">Как устроено занятие</h2>
+        </div>
+        <ol class="steps">
+          <li data-reveal>
+            <span class="step-number" aria-hidden="true">01</span>
+            <h3>Вспомните ответ</h3>
+            <p>В одних карточках нужен короткий ответ, в других — объяснение своими словами. Приложение проверит ответ.</p>
+          </li>
+          <li data-reveal>
+            <span class="step-number step-number--gold" aria-hidden="true">02</span>
+            <h3>Откройте подсказку</h3>
+            <p>Можно выбрать буквы, прочитать наводящий вопрос или посмотреть иллюстрацию. Вид подсказки зависит от карточки.</p>
+          </li>
+          <li data-reveal>
+            <span class="step-number step-number--sky" aria-hidden="true">03</span>
+            <h3>Вернитесь к сложному</h3>
+            <p>В итогах видно, что уже получилось. Трудные карточки можно повторить отдельно.</p>
+          </li>
+        </ol>
+      </section>
+
+      <section class="screens" id="screens" aria-labelledby="screens-title">
+        <div class="wrap screen-layout" id="demo">
+          <div class="screen-copy" data-reveal>
+            <h2 id="screens-title" class="paint-title">Занятия<br> в карточках</h2>
+            <p>В заданиях по русскому можно подобрать проверочное слово, в английском — послушать произношение, а в литературе — объяснить поступок героя своими словами.</p>
+            <p class="demo-note" hidden>Нажмите на центральный скриншот, чтобы открыть тест.</p>
+          </div>
+
+          <div class="gallery" role="region" aria-label="Примеры занятий">
+            <div class="gallery-stage">
+              <figure class="screen-slide">
+                <div class="phone-preview">
+                  <a class="image-link" href="/landing/assets/russian-lesson.jpg" data-demo="russian">
+                    <img src="/landing/assets/russian-lesson.jpg" alt="Первый вопрос по русскому языку о непроизносимых согласных, поле ответа пустое" width="713" height="1550" loading="lazy">
+                  </a>
+                </div>
+                <figcaption>Русский язык · 10 вопросов</figcaption>
+              </figure>
+              <figure class="screen-slide">
+                <div class="phone-preview">
+                  <a class="image-link" href="/landing/assets/english-lesson.jpg" data-demo="english">
+                    <img src="/landing/assets/english-lesson.jpg" alt="Первый вопрос по английскому языку с принятым ответом GET UP и кнопкой «Дальше»" width="713" height="1550" loading="lazy">
+                  </a>
+                </div>
+                <figcaption>Английский язык · 10 вопросов</figcaption>
+              </figure>
+              <figure class="screen-slide">
+                <div class="phone-preview">
+                  <a class="image-link" href="/landing/assets/literature-lesson.jpg" data-demo="literature">
+                    <img src="/landing/assets/literature-lesson.jpg" alt="Вопрос по «Васюткиному озеру» с рисованной подсказкой и полем для объяснения" width="713" height="1550" loading="lazy">
+                  </a>
+                </div>
+                <figcaption>Литература · 15 вопросов</figcaption>
+              </figure>
+            </div>
+            <p class="current-caption" aria-live="polite" hidden></p>
+          </div>
+        </div>
+      </section>
+
+      <section class="inside wrap" id="inside" aria-labelledby="inside-title">
+        <div class="section-heading" data-reveal>
+          <span class="eyebrow">Предметы и возможности</span>
+          <h2 id="inside-title" class="paint-title">Что внутри</h2>
+        </div>
+        <div class="class-spread">
+          <article class="class-leaf" data-reveal>
+            <a class="image-link class-art" href="/landing/assets/solar-system.jpg" aria-label="Увеличить обложку темы «Солнечная система»">
+              <img src="/landing/assets/solar-system.jpg" alt="Рисованная Земля и Солнце с обложки темы «Солнечная система»" width="810" height="540" loading="lazy">
+            </a>
+            <div class="class-copy">
+              <h3>2–4 классы</h3>
+              <p>От первых чисел и правил письма до устройства Солнечной системы.</p>
+              <ul>
+                <li>Русский язык</li><li>Математика</li><li>Литературное чтение</li>
+                <li>Окружающий мир</li><li>Английский язык</li>
+              </ul>
+            </div>
+          </article>
+          <article class="class-leaf" data-reveal>
+            <a class="image-link class-art" href="/landing/assets/mumu.jpg" aria-label="Увеличить обложку темы «Муму»">
+              <img src="/landing/assets/mumu.jpg" alt="Герасим и Муму на живописной обложке темы по литературе" width="810" height="540" loading="lazy">
+            </a>
+            <div class="class-copy">
+              <h3>5–7 классы</h3>
+              <p>Школьные произведения, математика, география и биология.</p>
+              <ul>
+                <li>Русский язык</li><li>Математика</li><li>Литература</li>
+                <li>География</li><li>Биология</li><li>Английский язык</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+        <section class="grade-catalogue" id="catalogue" aria-labelledby="catalogue-title" data-reveal hidden>
+          <header class="catalogue-header">
+            <div>
+              <h3 id="catalogue-title">Каталог по классам</h3>
+              <p>Выберите класс, чтобы увидеть примеры тем по каждому предмету.</p>
+            </div>
+            <fieldset class="grade-picker">
+              <legend>Класс</legend>
+              <div class="grade-options">
+                <label><input type="radio" name="catalogue-grade" value="2" checked><span>2</span></label>
+                <label><input type="radio" name="catalogue-grade" value="3"><span>3</span></label>
+                <label><input type="radio" name="catalogue-grade" value="4"><span>4</span></label>
+                <label><input type="radio" name="catalogue-grade" value="5"><span>5</span></label>
+                <label><input type="radio" name="catalogue-grade" value="6"><span>6</span></label>
+                <label><input type="radio" name="catalogue-grade" value="7"><span>7</span></label>
+              </div>
+            </fieldset>
+          </header>
+          <p class="catalogue-selection" aria-live="polite"></p>
+          <div class="catalogue-pages"><div class="catalogue-topics"></div></div>
+        </section>
+      </section>
+
+      <section class="reviews wrap" id="reviews" aria-labelledby="reviews-title">
+        <div class="reviews-panel" data-reveal>
+          <header class="reviews-header">
+            <div>
+              <h2 id="reviews-title" class="paint-title">Отзывы</h2>
+            </div>
+            <a class="paint-button" href="mailto:vspominalka.ru@gmail.com?subject=%D0%9E%D1%82%D0%B7%D1%8B%D0%B2%20%D0%BE%20%D0%92%D1%81%D0%BF%D0%BE%D0%BC%D0%B8%D0%BD%D0%B0%D0%BB%D0%BA%D0%B5">Написать отзыв</a>
+          </header>
+          <div class="review-grid">
+            <figure class="review-card">
+              <figcaption>Анна</figcaption>
+              <blockquote>Мы с сыном повторяли счёт до десяти. После занятия открыли только те карточки, в которых он ошибся. Так было проще понять, какие задания ещё надо разобрать вместе.</blockquote>
+            </figure>
+            <figure class="review-card">
+              <figcaption>Мария</figcaption>
+              <blockquote>Перед уроком мы с дочкой повторяли «Муму». Когда ей было трудно объяснить поступок Герасима, она открыла подсказку, а потом сформулировала ответ своими словами.</blockquote>
+            </figure>
+            <figure class="review-card">
+              <figcaption>Дмитрий</figcaption>
+              <blockquote>Мы с сыном повторяли английские слова по теме My day. Он сначала вспоминал перевод, а потом нажимал «Послушать» и повторял слово вслух.</blockquote>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="questions wrap" id="faq" aria-labelledby="questions-title">
+        <div class="questions-heading" data-reveal>
+          <h2 id="questions-title" class="paint-title">Частые вопросы</h2>
+          <p>О заданиях, подсказках и сохранении результатов.</p>
+        </div>
+        <div class="question-list" data-reveal>
+          <details>
+            <summary>Можно ли повторить конкретную тему перед контрольной?</summary>
+            <p>Да. Выберите класс, предмет и тему, например «Первый десяток» по математике или «Муму» по литературе. Начать можно с любой темы.</p>
+          </details>
+          <details>
+            <summary>Чем отличаются карточки «Слова» и «Образы»?</summary>
+            <p>В «Словах» нужно вспомнить короткий ответ. Приложение проверяет написание и учитывает допустимые варианты. В «Образах» можно объяснить своими словами, например почему герой так поступил. Там проверяется смысл ответа.</p>
+          </details>
+          <details>
+            <summary>Что делать, если ребёнок застрял на вопросе?</summary>
+            <p>В зависимости от карточки можно выбрать буквы, прочитать наводящий вопрос или открыть иллюстрацию. Вопрос также можно пропустить и вернуться к нему позже.</p>
+          </details>
+          <details>
+            <summary>Как понять, что ещё нужно повторить?</summary>
+            <p>В итогах занятия видно, какие карточки выучены и к каким стоит вернуться. В разделе «Трудные» можно отдельно повторить вопросы, которые вызвали затруднения.</p>
+          </details>
+          <details>
+            <summary>Если прерваться, придётся начинать сначала?</summary>
+            <p>На том же устройстве можно открыть начатую тему и продолжить с сохранённого места. Уже выученные карточки видны в прогрессе по теме.</p>
+          </details>
+          <details>
+            <summary>Нужно ли создавать аккаунт?</summary>
+            <p>Можно начать без регистрации. Гостевой прогресс сохраняется на устройстве. Вход по коду из письма нужен, если вы хотите синхронизировать результаты своего аккаунта между устройствами.</p>
+          </details>
+          <details>
+            <summary>Перенесутся ли гостевые результаты на новый телефон?</summary>
+            <p>Гостевые результаты остаются на исходном устройстве. Если войти в аккаунт, уже пройденные в гостевом режиме занятия останутся в гостевом профиле.</p>
+          </details>
+          <details>
+            <summary>Можно ли заниматься без интернета?</summary>
+            <p>Для занятий нужно подключение. По сети загружаются карточки и подсказки, проверяются ответы. Если связь пропадёт во время занятия, его можно продолжить после восстановления подключения.</p>
+          </details>
+        </div>
+      </section>
+
+      <section class="download" id="download" aria-labelledby="download-title">
+        <div class="wrap download-paper" data-reveal>
+          <div class="download-copy">
+            <h2 id="download-title" class="paint-title">Скачать «Вспоминалку»</h2>
+            <p data-install-status>Ссылки для скачивания появятся здесь.</p>
+          </div>
+          <div class="download-platforms" aria-label="Платформы">
+            <figure class="qr-area" data-platform="ios">
+              <div class="qr-placeholder" aria-hidden="true"><span>QR-код</span></div>
+              <img class="install-qr" data-install-qr alt="QR-код для установки на iPhone и iPad" width="108" height="108" hidden>
+              <figcaption><strong>iOS</strong><span>iPhone и iPad</span></figcaption>
+              <a class="store-link" data-store-link hidden>Установить на iOS</a>
+            </figure>
+            <figure class="qr-area" data-platform="android">
+              <div class="qr-placeholder" aria-hidden="true"><span>QR-код</span></div>
+              <img class="install-qr" data-install-qr alt="QR-код для установки на Android" width="108" height="108" hidden>
+              <figcaption><strong>Android</strong><span>Телефоны и планшеты</span></figcaption>
+              <a class="store-link" data-store-link hidden>Установить на Android</a>
+            </figure>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <a class="wordmark" href="#top">Вспоминалка</a>
+      <div class="site-links">
+        <a href="/privacy.html">Политика конфиденциальности</a>
+      </div>
+      <a class="back-top" href="#top">К началу <span aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
+
+  <dialog id="image-dialog" aria-label="Увеличенное изображение">
+    <form method="dialog"><button class="dialog-close" aria-label="Закрыть изображение">×</button></form>
+    <div class="dialog-media"><div class="phone-preview"><img alt=""></div></div>
+    <p hidden></p>
+  </dialog>
+</body>
+</html>

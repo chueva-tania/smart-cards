@@ -1,0 +1,21 @@
+--- a/index.html
++++ b/index.html
+@@ -244,14 +244,14 @@
+         <div class="wrap download-paper" data-reveal>
+           <div class="download-copy">
+             <h2 id="download-title" class="paint-title">Скачать «Вспоминалку»</h2>
+-            <p data-install-status>Ссылки для скачивания появятся здесь.</p>
++            <p data-install-status>Скачайте приложение для iPhone и iPad в App Store.</p>
+           </div>
+           <div class="download-platforms" aria-label="Платформы">
+             <figure class="qr-area" data-platform="ios">
+-              <div class="qr-placeholder" aria-hidden="true"><span>QR-код</span></div>
+-              <img class="install-qr" data-install-qr alt="QR-код для установки на iPhone и iPad" width="108" height="108" hidden>
++              <div class="qr-placeholder" aria-hidden="true" hidden><span>QR-код</span></div>
++              <img class="install-qr" data-install-qr src="/landing/assets/vspominalka-app-store.svg" alt="QR-код: скачать Вспоминалку в App Store" width="156" height="156">
+               <figcaption><strong>iOS</strong><span>iPhone и iPad</span></figcaption>
+-              <a class="store-link" data-store-link hidden>Установить на iOS</a>
++              <a class="store-link" data-store-link href="https://apps.apple.com/ru/app/id6806628265">Скачать в App Store</a>
+             </figure>
+             <figure class="qr-area" data-platform="android">
+               <div class="qr-placeholder" aria-hidden="true"><span>QR-код</span></div>
