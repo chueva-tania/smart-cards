@@ -1,0 +1,10 @@
+--- index.html
++++ index.html
+@@ -1,6 +1,7 @@
+ <!doctype html>
+ <html lang="ru">
+ <head>
++  <link rel="canonical" href="https://vspominalka.ru/">
+   <meta charset="utf-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+   <meta name="theme-color" content="#f8e8cb">

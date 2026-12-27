@@ -1,0 +1,6 @@
+{
+  "source_url": "https://vspominalka.ru/",
+  "source_sha256": "4063934567117f24e7cde6640a648a208489bcad68dcf8dbb2e6f8e80fa1fbfb",
+  "result_sha256": "222086fc55e4b97e974d44cc6b88b228489e12f9d92b76e9757a0b9cadccc7ee",
+  "change": "Only canonical link in head; do not replace newer live HTML with this captured copy without matching source hash."
+}
